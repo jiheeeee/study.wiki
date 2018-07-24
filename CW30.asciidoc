@@ -4,4 +4,11 @@
    최대 가능한 gap : max값 - min값 + 
  => 이 범위 내에서 후보를 선정해, 최적의 거리를 구하면 됨 +
 3. 후보 : gap == mid와 같다 +
-4. 
+4. gap을 하나하나 늘려가면서 판단해보기 +
+5. 간격이 gap일때, cnt를 구해 얼만큼의 공유기가 필요한지 알아본다. +
+6. left = 1(최소 가능한 gap), right = max값 - min값(최대 가능한 값) +
+7. left value update : cnt가 설치해야 할 공유기보다 클 때, 간격이 넘넘 좁은 것. +
+ => left = gap+1; 수행 +
+8. right value update : cnt가 설치해야할 공유기보다 적다면, 간격이 너무너무 큰 것. +
+ => right = gap-1; 수행 +
+9. 종료 조건 : left가 right와 같거나, 클 때! +
